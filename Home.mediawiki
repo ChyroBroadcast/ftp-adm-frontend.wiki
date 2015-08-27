@@ -1,5 +1,5 @@
 Welcome to the ftp-adm-frontend wiki!
 
 First page !
-[[Update SQL]]
-[[Links]]
+* [[Update SQL]]
+* [[Links]]
