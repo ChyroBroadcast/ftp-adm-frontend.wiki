@@ -31,3 +31,25 @@ Then migrate the database :
 ````
 php app/console doctrine:migrations:migrate
 ```
+
+
+## Update SQL Schema => the good way
+
+First edit your yml file for the good table. Ex: table User : 
+```
+Qlowd\FtpadmBundle\Ressources\config\doctrine\User.orm.yml
+``` 
+Change it ! 
+
+Then regenerate the Entity : 
+```
+$ php app/console doctrine:generate:entities QlowdFtpadmBundle:User 
+```
+Generate the migration sql script : 
+``` 
+php app/console doctrine:migrations:diff
+```
+Which create sql file in app/DoctrineMigration .
+
+Finaly, goto Update current.
+
