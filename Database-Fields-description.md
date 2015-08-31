@@ -44,7 +44,7 @@ User
  * fullname : user full name
  * password : user encrypted password
  * access : boolean, allows access to the web UI
- * is_active : boolean, true if the user is currently logged in
+ * is_active : boolean, if true the user account is enabled
  * is_admin : boolean, true if the user can modify Customer preferences and create users
 
 FtpXferLog              
