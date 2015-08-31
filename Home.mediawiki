@@ -3,3 +3,4 @@ Welcome to the ftp-adm-frontend wiki!
 First page !
 * [[Update SQL]]
 * [[Links]]
+* [[Database Fields description]]
