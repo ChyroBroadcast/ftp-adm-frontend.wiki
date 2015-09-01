@@ -17,6 +17,7 @@ Customer
  * name : unique name for customer, provided by Qlowd
  * total_space : storage quota (user allocated? There is no enforcement of this limit)
  * used_space : currently used storage space
+ * max_monthly_space : highest storage usage reached this month (for billing)
  * price : price per 10TB used
  * path : unique path for Customer (each Customer has one unique home folder in the storage space)
  * url : unique url identifying Customer's vhost (in the form <customer>.qlowd.io)
