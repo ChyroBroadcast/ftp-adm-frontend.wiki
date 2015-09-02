@@ -1,3 +1,5 @@
+See also LogFormat in documentation of proftpd
+
 ## Short format :
 * A : mod_auth.anon-passwd
 * a : remote ip address
